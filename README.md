@@ -29,7 +29,7 @@
 # PUT GENRE
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/87e2b668-b2bb-47c5-b754-0d40bec24bfe" />
 
-# GET GENRE setelah Isi data
+# GET GENRE setelah Isi dan update data
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/74529d8c-3294-4ff4-b90a-4dcc3ba5e445" />
 
 # DELETE GENRE
